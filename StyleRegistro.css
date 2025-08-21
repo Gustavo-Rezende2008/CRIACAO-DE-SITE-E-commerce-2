@@ -1,0 +1,185 @@
+* {margin: 0;
+    box-sizing: border-box;}
+
+
+
+
+
+/*HEADER*/
+header{background-color: #D0007D;
+     height: 100%;
+     width: 100%;
+     display: flex;
+     align-items: center;}
+
+.HeaderText{font-family: itim; color: white;}
+
+
+     /* AREA ELEMENTOS HEARDER*/
+
+     #ElementoHeader{display: flex;
+                     height: 8.5vw;
+                     width: 100%;
+                     align-items:center;}
+
+
+          /*AREA LOGO*/
+
+          #AreaLogo{display: flex;
+                margin-inline: 1%;
+                width: 18%;
+                height: 65%;
+                align-items:center;}
+
+          #Logo{width: 100%;}
+
+
+          /*AREA LOGO*/
+
+
+          /*AREA BARRA DE PESQUIÇA*/
+
+          #Pesquica{display: flex;
+                    flex-wrap: wrap;
+                    align-content:center;
+                    width: 16%;
+                    height: 100%;
+                    margin-right: 2%;}
+
+          #BarraDePesquica{border-radius: 50px;
+                           height: 2.3vw;
+                           width: 84%;
+                           margin-right: 1%;}
+
+            #LinkSVG{width:14%;
+                       height: auto;
+                       display: flex;
+                       flex-wrap: wrap;
+                       align-content:center;
+                       justify-content: center;
+                       margin-left: 1%;}
+
+
+          #SvgPesquica{width: 100%;
+                       height: 100%;
+                       fill: none;
+                       stroke: white;
+                       stroke-width: 0.5px;}
+
+          /*AREA BARRA DE PESQUIÇA*/
+
+          /*AREA PAGINAS*/
+
+          .Pag{display: flex;
+               flex-wrap: wrap;
+               text-align: center;
+               align-items: center;
+               justify-content: center;
+               font-size: 1.3vw;
+               font-family: ;}
+
+          .Pag>a{}
+
+          #Paginas{width: 32%;
+                   display:flex;
+                   gap: 10.5% ;
+                   margin-right: 2%;}
+
+          /*AREA PAGINAS*/
+
+          /*AREA LOGIN*/
+
+          #Login{display: flex;
+                 width: 27%;
+                 text-align: center;
+                 align-items: center;
+                 gap:5% ;
+                 margin-right: 2%;}
+
+          .Registro{height: 100%;
+                    width: 47.5% ;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;}
+
+
+          #Login>div>p{width: 95%;
+                       font-size: 1.3vw;
+                       margin-top: auto;}
+
+
+
+          .LoginBtn{background-color: #88004D;
+                    border-radius: 50px;
+                    margin-top: auto;
+                    width: 100%;
+                    font-size:1.3vw ;}
+          /*AREA LOGIN*/
+
+     /* AREA ELEMENTOS HEARDER*/
+
+/* Header*/
+/* AreaLogin*/
+
+section{width: 100%;
+        display: flex;
+        justify-content: center;}
+
+#Contorno{width: 60vw;
+          height: 40vw;
+          display: flex;
+          flex-wrap: wrap;
+          align-content: center;
+          justify-content: center;
+          margin-top: 6.5vw;
+          margin-bottom: 6.5vw;
+          border-width: 1VW;
+          border-style: solid;
+          border-color: #88004D;
+          border-radius: 50px;}
+
+#AreaLogin{
+          display: grid;
+          width: 50vw;
+          grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+          padding: 1vw;}
+          
+
+
+          /*Texto*/
+
+          #title{ width: 100%;
+                 text-align: center;
+                 font-size: 3vw;
+                 margin-bottom: 2vw;}
+     
+          .Text{font-size: 2vw;}
+          
+          /*Texto*/
+          /*Input*/
+
+          .input{width: 100%;
+                 height: 2.5vw;
+                 margin-bottom: 2vw;}
+
+          /*Input*/
+          /*LogarBtn*/
+
+          #FazerLogin{ 
+                       font-size: 2vw;
+                       text-align: center;
+                       width: 40%;
+                       align-content: center;
+                       border-radius: 50px;
+                       color: white;
+                       background-color: #88004D;}
+          /*LogarBtn*/
+/* AreaLogin*/
+
+
+/*Rodapé*/
+footer{width: 100%;
+      height: 15Vw;
+      background-color: #434343;}
+/*Rodapé*/

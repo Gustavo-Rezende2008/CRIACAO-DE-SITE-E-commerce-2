@@ -1,0 +1,196 @@
+* {margin: 0;
+    box-sizing: border-box;}
+
+
+
+
+
+/*HEADER*/
+header{background-color: #D0007D;
+     height: 100%;
+     width: 100%;
+     display: flex;
+     align-items: center;}
+
+.HeaderText{font-family: itim; color: white;}
+
+
+     /* AREA ELEMENTOS HEARDER*/
+
+     #ElementoHeader{display: flex;
+                     height: 8.5vw;
+                     width: 100%;
+                     align-items:center;}
+
+
+          /*AREA LOGO*/
+
+          #AreaLogo{display: flex;
+                margin-inline: 1%;
+                width: 18%;
+                height: 65%;
+                align-items:center;}
+
+          #Logo{width: 100%;}
+
+
+          /*AREA LOGO*/
+
+
+          /*AREA BARRA DE PESQUIÇA*/
+
+          #Pesquica{display: flex;
+                    flex-wrap: wrap;
+                    align-content:center;
+                    width: 16%;
+                    height: 100%;
+                    margin-right: 2%;}
+
+          #BarraDePesquica{border-radius: 50px;
+                           height: 2.3vw;
+                           width: 84%;
+                           margin-right: 1%;}
+
+            #LinkSVG{width:14%;
+                       height: auto;
+                       display: flex;
+                       flex-wrap: wrap;
+                       align-content:center;
+                       justify-content: center;
+                       margin-left: 1%;}
+
+
+          #SvgPesquica{width: 100%;
+                       height: 100%;
+                       fill: none;
+                       stroke: white;
+                       stroke-width: 0.5px;}
+
+          /*AREA BARRA DE PESQUIÇA*/
+
+          /*AREA PAGINAS*/
+
+          .Pag{display: flex;
+               flex-wrap: wrap;
+               text-align: center;
+               align-items: center;
+               justify-content: center;
+               font-size: 1.3vw;
+               font-family: ;}
+
+          .Pag>a{}
+
+          #Paginas{width: 32%;
+                   display:flex;
+                   gap: 10.5% ;
+                   margin-right: 2%;}
+
+          /*AREA PAGINAS*/
+
+          /*AREA LOGIN*/
+
+          #Login{display: flex;
+                 width: 27%;
+                 text-align: center;
+                 align-items: center;
+                 gap:5% ;
+                 margin-right: 2%;}
+
+          .Registro{height: 100%;
+                    width: 47.5% ;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    justify-content: center;}
+
+
+          #Login>div>p{width: 95%;
+                       font-size: 1.3vw;
+                       margin-top: auto;}
+
+
+
+          .LoginBtn{background-color: #88004D;
+                    border-radius: 50px;
+                    margin-top: auto;
+                    width: 100%;
+                    font-size:1.3vw ;}
+          /*AREA LOGIN*/
+
+     /* AREA ELEMENTOS HEARDER*/
+
+/* Header*/
+
+/* AreaBoasVindas*/
+#AreaBoasVindas{width: 100%;
+                height: 33vw ;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                margin-bottom: 7VW;}
+
+#AreaImagem{background-image:url(Bolo1.png);}
+
+     /* Texto Carrinho*/
+     #TextoCarrinho{display: grid;
+                    grid-template-rows:1.2fr 4.8fr;}
+
+          /*AreaCarrinho*/
+               #AreaCarrinho{display: flex;
+                             align-items: center;
+                             justify-content: right;}
+     
+               #CarrinhoBtn{background-color: #88004D;
+                            border-radius: 2vw;
+                            width: 15vw;
+                            height: 5vw;
+                            margin-right: 1.5vw;}
+          /*AreaCarrinho*/
+          /*AreaTexto*/
+                    #AreaTexto{display: flex;
+                               margin-top: 3vw;
+                               justify-content: center;
+                               text-align: center;
+                               font-size: 2.8vw;}
+          /*AreaTexto*/
+     /* Texto Carrinho*/     
+/* AreaBoasVindas*/
+/* Texto1*/
+.Texto{width: 100%;
+        display: flex;
+        margin-bottom: 5vw;
+        justify-content: center;
+        text-align: center;
+        font-size: 2.2vw;}
+/* Texto1*/
+/*AreaProdutos*/
+#AreaProdutos{width: 100%;
+               display: flex;
+               align-items: center;
+               flex-direction: column;}
+     /*Produtos*/
+     .Produtos{width:70vw;
+               margin-bottom: 5vw;
+               display: flex;
+               color:black}
+          /*Imagem Produto*/
+          .ImagenProduto{width: 35%;
+                         margin-right: 2%;}
+          /*Imagem Produto*/
+          /*Texto Produto*/
+          .TextoProduto{width: 63%;}
+
+          .DescricaoProduto{font-size: 2.2vw;
+                            width: 100%;
+                            margin-bottom: 3.5vw;}
+          .PrecoProduto{font-size: 2.6vw;}
+          /*Texto Produto*/
+     /*Produtos*/
+/*AreaProdutos*/
+/*Rodapé*/
+footer{width: 100%;
+      height: 15Vw;
+      background-color: #434343;}
+/*Rodapé*/
+
+
+
